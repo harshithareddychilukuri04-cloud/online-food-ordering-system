@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <h1 align="center"> Online-Food-Ordering-System </h1>
 
 Online Food Ordering System Website using basic PHP, SQL, HTML & CSS. You can use any one of XAMPP, WAMP or LAMP server to run the Web App on your local machine. It has a food ordering module for a customer. It also provides menu, orders and user management module for admin.
@@ -37,3 +38,6 @@ Find how the project looks in screenshots folder Or <a href="https://github.com/
 4. Go to the food database created and click on 'Import' option in the top menu
 5. Upload the jhatpat-foods.sql file and import it
 6. Open your web browser and check if you got the website running on your localhost (http://localhost:8080/www/)
+=======
+# online-food-ordering-system
+>>>>>>> 16dbca12f670dc2e947097ad3a826358639c026e
